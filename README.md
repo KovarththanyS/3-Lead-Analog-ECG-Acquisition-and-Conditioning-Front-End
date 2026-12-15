@@ -2,7 +2,7 @@
 
 An analog ECG (electrocardiogram) monitor built on a custom PCB. The board picks up the heart's electrical signal through electrodes, amplifies and filters it, and an ESP32-C3 shows the waveform and heart rate (BPM) on a small display.
 
-![Impulse Band](Images/enclosure.jpeg)
+![Impulse Band](Images/Images/enclosure.jpeg)
 
 ## ⚙️ How it works
 1. **Electrode input:** signals enter through a 3.5 mm audio jack (right arm, left arm, right leg).
