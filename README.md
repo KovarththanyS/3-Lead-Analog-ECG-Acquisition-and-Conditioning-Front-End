@@ -21,7 +21,8 @@ University of Moratuwa, EN2091 Laboratory Practice and Project.
 
 ## 📁 What's in this repository
 - `schematic/`: circuit schematic
-- `pcb/`: PCB layout and 3D view
+- `pcb/`: PCB layout 
+- - `Enclosure/`: 3D view
 - `images/`: photos of the board and test results
 - `firmware/`: ESP32 code
 
